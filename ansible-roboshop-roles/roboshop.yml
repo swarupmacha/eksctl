@@ -1,0 +1,5 @@
+- name: "configuration {{ component }}of server"
+  hosts: "{{ component }}"
+  became: yes
+  roles:
+  - "{{ component }}"
